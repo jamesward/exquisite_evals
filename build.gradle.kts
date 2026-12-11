@@ -26,12 +26,12 @@ dependencies {
     implementation("org.springaicommunity:spring-ai-starter-typesafe:0.4.0")
     implementation("org.springaicommunity:typesafe-spring-ai:0.4.0")
     // Maven's version ordering, for ReferenceFreshness (plexus-utils is only needed by classes we don't use)
-    implementation("org.apache.maven:maven-artifact:3.10.2") { exclude(group = "org.codehaus.plexus", module = "plexus-utils") }
+    implementation("org.apache.maven:maven-artifact:3.10.3") { exclude(group = "org.codehaus.plexus", module = "plexus-utils") }
     // -Pinspector: show the runs in a running Spring AI Inspector (it stays inactive when none is reachable)
     if (project.hasProperty("inspector")) implementation("org.springaicommunity:spring-ai-inspector-starter:0.0.1-SNAPSHOT")
 
     // Agent Skills, extracted with ./gradlew extractSkillsJars
-    skill("com.jamesward:skills:0.0.30")
+    skill("com.jamesward:skills:0.0.32")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
