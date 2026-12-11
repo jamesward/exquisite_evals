@@ -20,7 +20,7 @@ Follow the `zen-of-projects` Skill; this file records only project facts and exc
 
 ## Maintenance routine
 
-`.factory/MAINTENANCE.md` (weekly), following the `zen-of-projects` Skill.
+`.factory/MAINTENANCE.md` (weekly), following the `zen-of-maintenance` Skill.
 
 ## Exceptions to zen-of-projects
 
